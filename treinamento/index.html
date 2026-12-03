@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automação, RPA e Agentes de IA — Treinamento Comercial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="viewport"><div id="canvas"></div></div>
+<div id="hud" class="hud">
+  <div class="hud-left"><span id="hud-ch" class="hud-ch"></span></div>
+  <div class="hud-mid">
+    <button class="hb" id="hud-prev" aria-label="Slide anterior">‹</button>
+    <span id="hud-count" class="hud-count"></span>
+    <button class="hb" id="hud-next" aria-label="Próximo slide">›</button>
+  </div>
+  <div class="hud-right">
+    <button class="hb wide" id="hud-menu">Capítulos</button>
+    <button class="hb wide" id="hud-fs">Tela cheia</button>
+  </div>
+</div>
+<div id="menu" class="menu hidden"></div>
+<div id="player" class="player hidden"></div>
+<script src="core.js"></script>
+<script src="sims.js"></script>
+<script src="quiz.js"></script>
+<script src="slides.js"></script>
+</body>
+</html>
